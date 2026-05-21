@@ -1,0 +1,5 @@
+node_modules/
+serviceAccountKey.json
+front/linux/
+front/macos/
+front/windows/
